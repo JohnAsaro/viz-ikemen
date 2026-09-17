@@ -1,6 +1,6 @@
 # viz-ikemen
 
-Viz Ikemen is a game AI enviornment that can be used to train bots to play the game Ikemen GO entirely with visual information. Ikemen GO is an open source fighting game built in the GO programming language. Viz-ikemen uses the games "VS" mode as an enviornment to train an agent learner to battle the CPU opponents that exist in Ikemen GO.
+Viz Ikemen is a game AI environment that can be used to train bots to play the game Ikemen GO entirely with visual information. Ikemen GO is an open source fighting game built in the GO programming language. Viz-ikemen uses the games "VS" mode as an environment to train an autonomous learner agent to battle the CPU opponents that exist in Ikemen GO.
 
 ## Setup Instructions
 
@@ -15,13 +15,13 @@ Viz Ikemen is a game AI enviornment that can be used to train bots to play the g
 
 There is a wrapper for Ikemen GO contained in this repository called ikemen_wrapper_sb3. This is a wrapper for Viz Ikemen using the Gymnasium API. 
 It assumes some stablebaselines3 reinforcement learning algorithm will be used with it, and is set up to train models with PPO, but one could easily delete 
-any refrence to PPO, and use any Gymnasium supported learning algorithm. 
+any reference to PPO, and use any Gymnasium supported learning algorithm. 
 
-By default Viz-ikemen uses the "Kung Fu Man" (KFM) character as both the learner and CPU oponent, however, this can be easily configured in the wrappers to be a battle against any character supported by the Ikemen GO game. To change the learner character, one must update commands.py (or remove it entirely and replace the action space in the wrapper with one that will work for your new character), edit the wrapper to lead to this new learner, this new learner must have a command list layed out the same way and placed into an external.zss file the same way as kfm_env. Then you must edit external_interface.lua so that the action space table matches the action space of your new learner, and you must remove the refrences to KFM in the action handlers or change them such that they refrence the new learner.
+By default Viz-ikemen uses the "Kung Fu Man" (KFM) character as both the learner and CPU opponent, however, this can be easily configured in the wrappers to be a battle against any character supported by the Ikemen GO game. To change the learner character, one must update commands.py (or remove it entirely and replace the action space in the wrapper with one that will work for your new character), edit the wrapper to lead to this new learner, this new learner must have a command list laid out the same way and placed into an external.zss file the same way as kfm_env. Then you must edit external_interface.lua so that the action space table matches the action space of your new learner, and you must remove the references to KFM in the action handlers or change them such that they reference the new learner.
 
 ## Whats Actually Happening?
 
-The reason we have to compile my fork of Ikemen GO is that the communication between the game and Python wrapper happens through a SQL datebase called bridge.db. This obviously doesn't work natively, so I made the following modifications:
+The reason we have to compile my fork of Ikemen GO is that the communication between the game and Python wrapper happens through a SQL database called bridge.db. This obviously doesn't work natively, so I made the following modifications:
    - Added the fps parameter to the quick launch 
    - Adding SQLite functionality to the compiled game file
    - Adding a function in the games code that writes the screen buffer to bridge.db
@@ -33,7 +33,7 @@ The pipeline is: Python wrapper writes an action to bridge.db, external_interfac
 ### Features
 
 - Easy to use interface for controlling the "Kung Fu Man" character in Ikemen GO through Python. 
-- Proof of concept implementations of the interface in the open AI gym enviornments, utilizing stablebaselines3's DQN and PPO implementations to train CNN based agents that use the "Kung Fu Man" character to play Ikemen GO. 
+- Proof of concept implementations of the interface in the open AI gym environments, utilizing stablebaselines3's DQN and PPO implementations to train CNN based agents that use the "Kung Fu Man" character to play Ikemen GO. 
 
 ## Results
 
