@@ -1,7 +1,7 @@
 # viz-ikemen
 
-Viz Ikemen is a tool that can be used to train autonomous agents (learners) to play the game Ikemen GO entirely with visual information. Ikemen GO is an open source fighting game built in the GO programming language.
-
+ Viz Ikemen is a game tool that can be used to train autonomous agents to play the game Ikemen GO entirely with visual information. Ikemen GO is an open source fighting game built in the GO programming language. Viz Ikemen uses the games "VS" mode as an enviornment to train agents to battle CPU opponents in Ikemen GO. 
+ 
 ## Setup Instructions
 
 1. Clone [this fork of Ikemen GO](https://github.com/JohnAsaro/Ikemen-GO) into folder A
