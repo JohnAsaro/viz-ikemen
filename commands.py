@@ -1,3 +1,5 @@
+# Note, this is written in Python because I personally used viz-ikemen with Python based deep learning algorithms but theres no real reason why you couldnt use viz-ikemen with a different langauge if you wanted to. Just use a similiar list or array or vector that maps actions to the index of the action mapping in external.zss 
+
 ACTIONS = ["None", "Triple Kung Fu Palm", "Smash Kung Fu Upper", "Kung Fu Blocking (Air/High)", "Kung Fu Blocking (Low)",
             "Light KF Upper", "Strong KF Upper", "Fast KF Upper", "Light KF Palm", "Strong KF Palm", "Fast KF Palm", 
             "Light KF Blow", "Strong KF Blow", "Fast KF Blow", "Light KF Zankou", "Strong KF Zankou", "Fast KF Zankou", 
