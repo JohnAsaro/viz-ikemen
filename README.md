@@ -26,4 +26,4 @@ The version of the "Kung Fu Man" character contained in this repository is modif
 
 ## How to use:
 
-For an example of how to actually use viz-ikemen please refer to this repository https://github.com/JohnAsaro/viz-ikemen-playground, it contains example Python wrappers that make use of viz-ikemen as well as a trained model. 
+For an example of how to actually use viz-ikemen please refer to [this](https://github.com/JohnAsaro/viz-ikemen-playground) repository, it contains example Python wrappers that make use of viz-ikemen as well as a trained model. 
